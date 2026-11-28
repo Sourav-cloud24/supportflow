@@ -1,0 +1,1442 @@
+[
+  {
+    "messageId": "MSG-135",
+    "ticketId": "TKT-1035",
+    "senderId": "CUS-001",
+    "messageType": "customer",
+    "content": "I am trying to download the invoice for my latest subscription payment, but the download button is not working.",
+    "createdAt": "2026-11-20T01:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-136",
+    "ticketId": "TKT-1035",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Hello John, I will check the invoice generation status and verify the available download options.",
+    "createdAt": "2026-11-20T01:44:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-137",
+    "ticketId": "TKT-1035",
+    "senderId": "CUS-001",
+    "messageType": "customer",
+    "content": "The invoice appears in my billing history, but nothing happens when I click Download.",
+    "createdAt": "2026-11-20T01:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-138",
+    "ticketId": "TKT-1035",
+    "senderId": "AGT-005",
+    "messageType": "internal_note",
+    "content": "Verify the invoice file reference and document generation status.",
+    "createdAt": "2026-11-20T02:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-139",
+    "ticketId": "TKT-1035",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Your invoice has been regenerated successfully. You can now download it from the billing history section.",
+    "createdAt": "2026-11-20T02:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-107",
+    "ticketId": "TKT-1028",
+    "senderId": "CUS-011",
+    "messageType": "customer",
+    "content": "The dashboard remains on the loading screen and does not display any information.",
+    "createdAt": "2026-11-20T03:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-108",
+    "ticketId": "TKT-1028",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello Ethan, We are investigating the dashboard loading issue. Could you tell me when you first noticed the problem?",
+    "createdAt": "2026-11-20T03:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-109",
+    "ticketId": "TKT-1028",
+    "senderId": "CUS-011",
+    "messageType": "customer",
+    "content": "It started after the latest application update. Other pages are loading correctly.",
+    "createdAt": "2026-11-20T03:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-110",
+    "ticketId": "TKT-1028",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Please confirm your browser version and whether clearing the browser cache makes any difference.",
+    "createdAt": "2026-11-20T03:57:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-081",
+    "ticketId": "TKT-1021",
+    "senderId": "CUS-007",
+    "messageType": "customer",
+    "content": "Our company has added new team members, and we would like to upgrade our existing subscription plan.",
+    "createdAt": "2026-11-20T05:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-023",
+    "ticketId": "TKT-1007",
+    "senderId": "CUS-013",
+    "messageType": "customer",
+    "content": "Whenever I upload a PDF document, the application displays an upload failed message.",
+    "createdAt": "2026-11-20T08:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-024",
+    "ticketId": "TKT-1007",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Hello Benjamin, I will investigate the file upload issue. Please confirm the document format and approximate file size.",
+    "createdAt": "2026-11-20T08:46:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-025",
+    "ticketId": "TKT-1007",
+    "senderId": "CUS-013",
+    "messageType": "customer",
+    "content": "The file is a PDF and is approximately 4 MB. Other PDF files are also failing.",
+    "createdAt": "2026-11-20T08:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-026",
+    "ticketId": "TKT-1007",
+    "senderId": "AGT-001",
+    "messageType": "internal_note",
+    "content": "Review file upload validation, storage availability and supported document formats.",
+    "createdAt": "2026-11-20T09:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-130",
+    "ticketId": "TKT-1034",
+    "senderId": "CUS-009",
+    "messageType": "customer",
+    "content": "My monthly subscription payment failed, even though the card details are correct.",
+    "createdAt": "2026-11-21T01:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-131",
+    "ticketId": "TKT-1034",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello James, I understand your concern. I will review the payment transaction and check the subscription status.",
+    "createdAt": "2026-11-21T01:58:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-132",
+    "ticketId": "TKT-1034",
+    "senderId": "CUS-009",
+    "messageType": "customer",
+    "content": "The payment was attempted twice, but I have not received any confirmation.",
+    "createdAt": "2026-11-21T02:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-133",
+    "ticketId": "TKT-1034",
+    "senderId": "AGT-004",
+    "messageType": "internal_note",
+    "content": "Check payment gateway transaction references and verify whether any duplicate authorization exists.",
+    "createdAt": "2026-11-21T02:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-134",
+    "ticketId": "TKT-1034",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "The payment issue has been corrected and your subscription is active again. No duplicate payment was recorded.",
+    "createdAt": "2026-11-21T02:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-103",
+    "ticketId": "TKT-1027",
+    "senderId": "CUS-004",
+    "messageType": "customer",
+    "content": "I am trying to download the invoice for my latest subscription payment, but the download button is not working.",
+    "createdAt": "2026-11-21T03:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-104",
+    "ticketId": "TKT-1027",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Hello Emma, I will check the invoice generation status and verify the available download options.",
+    "createdAt": "2026-11-21T03:46:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-105",
+    "ticketId": "TKT-1027",
+    "senderId": "CUS-004",
+    "messageType": "customer",
+    "content": "The invoice appears in my billing history, but nothing happens when I click Download.",
+    "createdAt": "2026-11-21T03:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-106",
+    "ticketId": "TKT-1027",
+    "senderId": "AGT-003",
+    "messageType": "internal_note",
+    "content": "Verify the invoice file reference and document generation status.",
+    "createdAt": "2026-11-21T04:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-076",
+    "ticketId": "TKT-1020",
+    "senderId": "CUS-015",
+    "messageType": "customer",
+    "content": "The dashboard remains on the loading screen and does not display any information.",
+    "createdAt": "2026-11-21T05:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-077",
+    "ticketId": "TKT-1020",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello Lucas, We are investigating the dashboard loading issue. Could you tell me when you first noticed the problem?",
+    "createdAt": "2026-11-21T05:34:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-078",
+    "ticketId": "TKT-1020",
+    "senderId": "CUS-015",
+    "messageType": "customer",
+    "content": "It started after the latest application update. Other pages are loading correctly.",
+    "createdAt": "2026-11-21T05:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-079",
+    "ticketId": "TKT-1020",
+    "senderId": "AGT-002",
+    "messageType": "internal_note",
+    "content": "Investigate dashboard request failures and check whether the issue is related to the latest release.",
+    "createdAt": "2026-11-21T05:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-080",
+    "ticketId": "TKT-1020",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "The dashboard issue has been resolved. Please refresh the application and verify that your information is displayed correctly.",
+    "createdAt": "2026-11-21T06:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-046",
+    "ticketId": "TKT-1013",
+    "senderId": "CUS-010",
+    "messageType": "customer",
+    "content": "Our company has added new team members, and we would like to upgrade our existing subscription plan.",
+    "createdAt": "2026-11-21T07:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-047",
+    "ticketId": "TKT-1013",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Hello Isabella, I can assist with your subscription upgrade. I will review your current plan and available upgrade options.",
+    "createdAt": "2026-11-21T07:12:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-048",
+    "ticketId": "TKT-1013",
+    "senderId": "CUS-010",
+    "messageType": "customer",
+    "content": "We need access for approximately ten additional users.",
+    "createdAt": "2026-11-21T07:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-049",
+    "ticketId": "TKT-1013",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Please confirm the required number of user accounts and whether you prefer monthly or annual billing.",
+    "createdAt": "2026-11-21T07:42:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-020",
+    "ticketId": "TKT-1006",
+    "senderId": "CUS-006",
+    "messageType": "customer",
+    "content": "I am no longer receiving email notifications for important updates in my account.",
+    "createdAt": "2026-11-21T08:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-021",
+    "ticketId": "TKT-1006",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Hello Olivia, I will review your notification preferences and check whether emails are being delivered correctly.",
+    "createdAt": "2026-11-21T09:00:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-022",
+    "ticketId": "TKT-1006",
+    "senderId": "CUS-006",
+    "messageType": "customer",
+    "content": "My notification settings are enabled, and I have already checked the spam folder.",
+    "createdAt": "2026-11-21T09:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-156",
+    "ticketId": "TKT-1040",
+    "senderId": "CUS-006",
+    "messageType": "customer",
+    "content": "One of our recently added team members cannot access the company workspace.",
+    "createdAt": "2026-11-22T00:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-157",
+    "ticketId": "TKT-1040",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello Olivia, I will review the team invitation and workspace access settings for the affected member.",
+    "createdAt": "2026-11-22T00:34:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-158",
+    "ticketId": "TKT-1040",
+    "senderId": "CUS-006",
+    "messageType": "customer",
+    "content": "The team member accepted the invitation, but the workspace is not appearing.",
+    "createdAt": "2026-11-22T00:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-159",
+    "ticketId": "TKT-1040",
+    "senderId": "AGT-004",
+    "messageType": "internal_note",
+    "content": "Verify the invitation status, workspace membership and assigned access permissions.",
+    "createdAt": "2026-11-22T00:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-160",
+    "ticketId": "TKT-1040",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "The workspace membership has been corrected. The team member can now access the company workspace.",
+    "createdAt": "2026-11-22T01:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-126",
+    "ticketId": "TKT-1033",
+    "senderId": "CUS-002",
+    "messageType": "customer",
+    "content": "I have been trying to log in since this morning, but the application keeps showing an invalid credentials error.",
+    "createdAt": "2026-11-22T02:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-127",
+    "ticketId": "TKT-1033",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Hello Sarah, Thank you for contacting support. I will investigate your account access issue. Could you confirm whether you recently changed your password?",
+    "createdAt": "2026-11-22T02:12:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-128",
+    "ticketId": "TKT-1033",
+    "senderId": "CUS-002",
+    "messageType": "customer",
+    "content": "Yes, I changed my password yesterday. The new password is not working either.",
+    "createdAt": "2026-11-22T02:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-129",
+    "ticketId": "TKT-1033",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Could you confirm the approximate time of your last successful login and the browser you are using?",
+    "createdAt": "2026-11-22T02:42:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-100",
+    "ticketId": "TKT-1026",
+    "senderId": "CUS-012",
+    "messageType": "customer",
+    "content": "My monthly subscription payment failed, even though the card details are correct.",
+    "createdAt": "2026-11-22T03:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-101",
+    "ticketId": "TKT-1026",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello Charlotte, I understand your concern. I will review the payment transaction and check the subscription status.",
+    "createdAt": "2026-11-22T04:00:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-102",
+    "ticketId": "TKT-1026",
+    "senderId": "CUS-012",
+    "messageType": "customer",
+    "content": "The payment was attempted twice, but I have not received any confirmation.",
+    "createdAt": "2026-11-22T04:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-042",
+    "ticketId": "TKT-1012",
+    "senderId": "CUS-003",
+    "messageType": "customer",
+    "content": "The dashboard remains on the loading screen and does not display any information.",
+    "createdAt": "2026-11-22T07:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-043",
+    "ticketId": "TKT-1012",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Hello Michael, We are investigating the dashboard loading issue. Could you tell me when you first noticed the problem?",
+    "createdAt": "2026-11-22T07:26:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-044",
+    "ticketId": "TKT-1012",
+    "senderId": "CUS-003",
+    "messageType": "customer",
+    "content": "It started after the latest application update. Other pages are loading correctly.",
+    "createdAt": "2026-11-22T07:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-045",
+    "ticketId": "TKT-1012",
+    "senderId": "AGT-006",
+    "messageType": "internal_note",
+    "content": "Investigate dashboard request failures and check whether the issue is related to the latest release.",
+    "createdAt": "2026-11-22T07:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-015",
+    "ticketId": "TKT-1005",
+    "senderId": "CUS-014",
+    "messageType": "customer",
+    "content": "Our company has added new team members, and we would like to upgrade our existing subscription plan.",
+    "createdAt": "2026-11-22T09:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-016",
+    "ticketId": "TKT-1005",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Hello Amelia, I can assist with your subscription upgrade. I will review your current plan and available upgrade options.",
+    "createdAt": "2026-11-22T09:14:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-017",
+    "ticketId": "TKT-1005",
+    "senderId": "CUS-014",
+    "messageType": "customer",
+    "content": "We need access for approximately ten additional users.",
+    "createdAt": "2026-11-22T09:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-018",
+    "ticketId": "TKT-1005",
+    "senderId": "AGT-005",
+    "messageType": "internal_note",
+    "content": "Review the current subscription allocation and suitable upgrade plans.",
+    "createdAt": "2026-11-22T09:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-019",
+    "ticketId": "TKT-1005",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Your subscription upgrade has been processed. The additional user allocation is now available.",
+    "createdAt": "2026-11-22T10:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-151",
+    "ticketId": "TKT-1039",
+    "senderId": "CUS-014",
+    "messageType": "customer",
+    "content": "Whenever I upload a PDF document, the application displays an upload failed message.",
+    "createdAt": "2026-11-23T00:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-152",
+    "ticketId": "TKT-1039",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Hello Amelia, I will investigate the file upload issue. Please confirm the document format and approximate file size.",
+    "createdAt": "2026-11-23T00:48:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-153",
+    "ticketId": "TKT-1039",
+    "senderId": "CUS-014",
+    "messageType": "customer",
+    "content": "The file is a PDF and is approximately 4 MB. Other PDF files are also failing.",
+    "createdAt": "2026-11-23T00:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-154",
+    "ticketId": "TKT-1039",
+    "senderId": "AGT-003",
+    "messageType": "internal_note",
+    "content": "Review file upload validation, storage availability and supported document formats.",
+    "createdAt": "2026-11-23T01:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-155",
+    "ticketId": "TKT-1039",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "The document upload issue has been resolved. You can now retry uploading your PDF files.",
+    "createdAt": "2026-11-23T01:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-122",
+    "ticketId": "TKT-1032",
+    "senderId": "CUS-010",
+    "messageType": "customer",
+    "content": "One of our recently added team members cannot access the company workspace.",
+    "createdAt": "2026-11-23T02:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-123",
+    "ticketId": "TKT-1032",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello Isabella, I will review the team invitation and workspace access settings for the affected member.",
+    "createdAt": "2026-11-23T02:26:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-124",
+    "ticketId": "TKT-1032",
+    "senderId": "CUS-010",
+    "messageType": "customer",
+    "content": "The team member accepted the invitation, but the workspace is not appearing.",
+    "createdAt": "2026-11-23T02:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-125",
+    "ticketId": "TKT-1032",
+    "senderId": "AGT-002",
+    "messageType": "internal_note",
+    "content": "Verify the invitation status, workspace membership and assigned access permissions.",
+    "createdAt": "2026-11-23T02:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-095",
+    "ticketId": "TKT-1025",
+    "senderId": "CUS-005",
+    "messageType": "customer",
+    "content": "I have been trying to log in since this morning, but the application keeps showing an invalid credentials error.",
+    "createdAt": "2026-11-23T04:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-096",
+    "ticketId": "TKT-1025",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Hello David, Thank you for contacting support. I will investigate your account access issue. Could you confirm whether you recently changed your password?",
+    "createdAt": "2026-11-23T04:14:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-097",
+    "ticketId": "TKT-1025",
+    "senderId": "CUS-005",
+    "messageType": "customer",
+    "content": "Yes, I changed my password yesterday. The new password is not working either.",
+    "createdAt": "2026-11-23T04:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-098",
+    "ticketId": "TKT-1025",
+    "senderId": "AGT-001",
+    "messageType": "internal_note",
+    "content": "Review account lockout events and verify the password reset history.",
+    "createdAt": "2026-11-23T04:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-099",
+    "ticketId": "TKT-1025",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "We have restored your account access. Please use the password reset option and try signing in again.",
+    "createdAt": "2026-11-23T05:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-067",
+    "ticketId": "TKT-1018",
+    "senderId": "CUS-001",
+    "messageType": "customer",
+    "content": "My monthly subscription payment failed, even though the card details are correct.",
+    "createdAt": "2026-11-23T05:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-068",
+    "ticketId": "TKT-1018",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Hello John, I understand your concern. I will review the payment transaction and check the subscription status.",
+    "createdAt": "2026-11-23T06:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-069",
+    "ticketId": "TKT-1018",
+    "senderId": "CUS-001",
+    "messageType": "customer",
+    "content": "The payment was attempted twice, but I have not received any confirmation.",
+    "createdAt": "2026-11-23T06:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-070",
+    "ticketId": "TKT-1018",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Please provide the transaction reference and the last four digits of your payment card. Do not share the full card number.",
+    "createdAt": "2026-11-23T06:27:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-041",
+    "ticketId": "TKT-1011",
+    "senderId": "CUS-011",
+    "messageType": "customer",
+    "content": "I am trying to download the invoice for my latest subscription payment, but the download button is not working.",
+    "createdAt": "2026-11-23T07:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-147",
+    "ticketId": "TKT-1038",
+    "senderId": "CUS-007",
+    "messageType": "customer",
+    "content": "I am no longer receiving email notifications for important updates in my account.",
+    "createdAt": "2026-11-24T00:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-148",
+    "ticketId": "TKT-1038",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello Daniel, I will review your notification preferences and check whether emails are being delivered correctly.",
+    "createdAt": "2026-11-24T01:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-149",
+    "ticketId": "TKT-1038",
+    "senderId": "CUS-007",
+    "messageType": "customer",
+    "content": "My notification settings are enabled, and I have already checked the spam folder.",
+    "createdAt": "2026-11-24T01:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-150",
+    "ticketId": "TKT-1038",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Could you confirm the email address registered on your account and the last notification you received?",
+    "createdAt": "2026-11-24T01:27:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-121",
+    "ticketId": "TKT-1031",
+    "senderId": "CUS-003",
+    "messageType": "customer",
+    "content": "Whenever I upload a PDF document, the application displays an upload failed message.",
+    "createdAt": "2026-11-24T02:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-090",
+    "ticketId": "TKT-1024",
+    "senderId": "CUS-013",
+    "messageType": "customer",
+    "content": "One of our recently added team members cannot access the company workspace.",
+    "createdAt": "2026-11-24T04:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-091",
+    "ticketId": "TKT-1024",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Hello Benjamin, I will review the team invitation and workspace access settings for the affected member.",
+    "createdAt": "2026-11-24T04:28:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-092",
+    "ticketId": "TKT-1024",
+    "senderId": "CUS-013",
+    "messageType": "customer",
+    "content": "The team member accepted the invitation, but the workspace is not appearing.",
+    "createdAt": "2026-11-24T04:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-093",
+    "ticketId": "TKT-1024",
+    "senderId": "AGT-006",
+    "messageType": "internal_note",
+    "content": "Verify the invitation status, workspace membership and assigned access permissions.",
+    "createdAt": "2026-11-24T04:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-094",
+    "ticketId": "TKT-1024",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "The workspace membership has been corrected. The team member can now access the company workspace.",
+    "createdAt": "2026-11-24T05:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-063",
+    "ticketId": "TKT-1017",
+    "senderId": "CUS-009",
+    "messageType": "customer",
+    "content": "I have been trying to log in since this morning, but the application keeps showing an invalid credentials error.",
+    "createdAt": "2026-11-24T06:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-064",
+    "ticketId": "TKT-1017",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Hello James, Thank you for contacting support. I will investigate your account access issue. Could you confirm whether you recently changed your password?",
+    "createdAt": "2026-11-24T06:16:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-065",
+    "ticketId": "TKT-1017",
+    "senderId": "CUS-009",
+    "messageType": "customer",
+    "content": "Yes, I changed my password yesterday. The new password is not working either.",
+    "createdAt": "2026-11-24T06:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-066",
+    "ticketId": "TKT-1017",
+    "senderId": "AGT-005",
+    "messageType": "internal_note",
+    "content": "Review account lockout events and verify the password reset history.",
+    "createdAt": "2026-11-24T06:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-036",
+    "ticketId": "TKT-1010",
+    "senderId": "CUS-004",
+    "messageType": "customer",
+    "content": "My monthly subscription payment failed, even though the card details are correct.",
+    "createdAt": "2026-11-24T07:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-037",
+    "ticketId": "TKT-1010",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello Emma, I understand your concern. I will review the payment transaction and check the subscription status.",
+    "createdAt": "2026-11-24T08:04:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-038",
+    "ticketId": "TKT-1010",
+    "senderId": "CUS-004",
+    "messageType": "customer",
+    "content": "The payment was attempted twice, but I have not received any confirmation.",
+    "createdAt": "2026-11-24T08:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-039",
+    "ticketId": "TKT-1010",
+    "senderId": "AGT-004",
+    "messageType": "internal_note",
+    "content": "Check payment gateway transaction references and verify whether any duplicate authorization exists.",
+    "createdAt": "2026-11-24T08:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-040",
+    "ticketId": "TKT-1010",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "The payment issue has been corrected and your subscription is active again. No duplicate payment was recorded.",
+    "createdAt": "2026-11-24T08:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-006",
+    "ticketId": "TKT-1003",
+    "senderId": "CUS-015",
+    "messageType": "customer",
+    "content": "I am trying to download the invoice for my latest subscription payment, but the download button is not working.",
+    "createdAt": "2026-11-24T09:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-007",
+    "ticketId": "TKT-1003",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Hello Lucas, I will check the invoice generation status and verify the available download options.",
+    "createdAt": "2026-11-24T09:42:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-008",
+    "ticketId": "TKT-1003",
+    "senderId": "CUS-015",
+    "messageType": "customer",
+    "content": "The invoice appears in my billing history, but nothing happens when I click Download.",
+    "createdAt": "2026-11-24T09:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-009",
+    "ticketId": "TKT-1003",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Could you share the invoice reference number and confirm whether the same issue occurs in another browser?",
+    "createdAt": "2026-11-24T10:12:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-143",
+    "ticketId": "TKT-1037",
+    "senderId": "CUS-015",
+    "messageType": "customer",
+    "content": "Our company has added new team members, and we would like to upgrade our existing subscription plan.",
+    "createdAt": "2026-11-25T01:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-144",
+    "ticketId": "TKT-1037",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Hello Lucas, I can assist with your subscription upgrade. I will review your current plan and available upgrade options.",
+    "createdAt": "2026-11-25T01:16:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-145",
+    "ticketId": "TKT-1037",
+    "senderId": "CUS-015",
+    "messageType": "customer",
+    "content": "We need access for approximately ten additional users.",
+    "createdAt": "2026-11-25T01:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-146",
+    "ticketId": "TKT-1037",
+    "senderId": "AGT-001",
+    "messageType": "internal_note",
+    "content": "Review the current subscription allocation and suitable upgrade plans.",
+    "createdAt": "2026-11-25T01:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-116",
+    "ticketId": "TKT-1030",
+    "senderId": "CUS-010",
+    "messageType": "customer",
+    "content": "I am no longer receiving email notifications for important updates in my account.",
+    "createdAt": "2026-11-25T02:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-117",
+    "ticketId": "TKT-1030",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Hello Isabella, I will review your notification preferences and check whether emails are being delivered correctly.",
+    "createdAt": "2026-11-25T03:04:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-118",
+    "ticketId": "TKT-1030",
+    "senderId": "CUS-010",
+    "messageType": "customer",
+    "content": "My notification settings are enabled, and I have already checked the spam folder.",
+    "createdAt": "2026-11-25T03:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-119",
+    "ticketId": "TKT-1030",
+    "senderId": "AGT-006",
+    "messageType": "internal_note",
+    "content": "Review notification preferences and inspect the email delivery event history.",
+    "createdAt": "2026-11-25T03:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-120",
+    "ticketId": "TKT-1030",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Your notification delivery settings have been corrected. New email notifications should now arrive normally.",
+    "createdAt": "2026-11-25T03:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-086",
+    "ticketId": "TKT-1023",
+    "senderId": "CUS-006",
+    "messageType": "customer",
+    "content": "Whenever I upload a PDF document, the application displays an upload failed message.",
+    "createdAt": "2026-11-25T04:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-087",
+    "ticketId": "TKT-1023",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Hello Olivia, I will investigate the file upload issue. Please confirm the document format and approximate file size.",
+    "createdAt": "2026-11-25T04:42:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-088",
+    "ticketId": "TKT-1023",
+    "senderId": "CUS-006",
+    "messageType": "customer",
+    "content": "The file is a PDF and is approximately 4 MB. Other PDF files are also failing.",
+    "createdAt": "2026-11-25T04:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-089",
+    "ticketId": "TKT-1023",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Please confirm whether the issue also occurs with a smaller PDF document.",
+    "createdAt": "2026-11-25T05:12:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-060",
+    "ticketId": "TKT-1016",
+    "senderId": "CUS-002",
+    "messageType": "customer",
+    "content": "One of our recently added team members cannot access the company workspace.",
+    "createdAt": "2026-11-25T06:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-061",
+    "ticketId": "TKT-1016",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello Sarah, I will review the team invitation and workspace access settings for the affected member.",
+    "createdAt": "2026-11-25T06:30:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-062",
+    "ticketId": "TKT-1016",
+    "senderId": "CUS-002",
+    "messageType": "customer",
+    "content": "The team member accepted the invitation, but the workspace is not appearing.",
+    "createdAt": "2026-11-25T06:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-002",
+    "ticketId": "TKT-1002",
+    "senderId": "CUS-008",
+    "messageType": "customer",
+    "content": "My monthly subscription payment failed, even though the card details are correct.",
+    "createdAt": "2026-11-25T09:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-003",
+    "ticketId": "TKT-1002",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello Sophia, I understand your concern. I will review the payment transaction and check the subscription status.",
+    "createdAt": "2026-11-25T09:56:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-004",
+    "ticketId": "TKT-1002",
+    "senderId": "CUS-008",
+    "messageType": "customer",
+    "content": "The payment was attempted twice, but I have not received any confirmation.",
+    "createdAt": "2026-11-25T10:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-005",
+    "ticketId": "TKT-1002",
+    "senderId": "AGT-002",
+    "messageType": "internal_note",
+    "content": "Check payment gateway transaction references and verify whether any duplicate authorization exists.",
+    "createdAt": "2026-11-25T10:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-140",
+    "ticketId": "TKT-1036",
+    "senderId": "CUS-008",
+    "messageType": "customer",
+    "content": "The dashboard remains on the loading screen and does not display any information.",
+    "createdAt": "2026-11-26T01:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-141",
+    "ticketId": "TKT-1036",
+    "senderId": "AGT-006",
+    "messageType": "agent",
+    "content": "Hello Sophia, We are investigating the dashboard loading issue. Could you tell me when you first noticed the problem?",
+    "createdAt": "2026-11-26T01:30:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-142",
+    "ticketId": "TKT-1036",
+    "senderId": "CUS-008",
+    "messageType": "customer",
+    "content": "It started after the latest application update. Other pages are loading correctly.",
+    "createdAt": "2026-11-26T01:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-111",
+    "ticketId": "TKT-1029",
+    "senderId": "CUS-003",
+    "messageType": "customer",
+    "content": "Our company has added new team members, and we would like to upgrade our existing subscription plan.",
+    "createdAt": "2026-11-26T03:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-112",
+    "ticketId": "TKT-1029",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Hello Michael, I can assist with your subscription upgrade. I will review your current plan and available upgrade options.",
+    "createdAt": "2026-11-26T03:18:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-113",
+    "ticketId": "TKT-1029",
+    "senderId": "CUS-003",
+    "messageType": "customer",
+    "content": "We need access for approximately ten additional users.",
+    "createdAt": "2026-11-26T03:22:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-114",
+    "ticketId": "TKT-1029",
+    "senderId": "AGT-005",
+    "messageType": "internal_note",
+    "content": "Review the current subscription allocation and suitable upgrade plans.",
+    "createdAt": "2026-11-26T03:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-010",
+    "ticketId": "TKT-1004",
+    "senderId": "CUS-007",
+    "messageType": "customer",
+    "content": "The dashboard remains on the loading screen and does not display any information.",
+    "createdAt": "2026-11-26T03:42:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-050",
+    "ticketId": "TKT-1014",
+    "senderId": "CUS-002",
+    "messageType": "customer",
+    "content": "I am no longer receiving email notifications for important updates in my account.",
+    "createdAt": "2026-11-26T03:42:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-011",
+    "ticketId": "TKT-1004",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello Daniel, We are investigating the dashboard loading issue. Could you tell me when you first noticed the problem?",
+    "createdAt": "2026-11-26T03:53:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-051",
+    "ticketId": "TKT-1014",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello Sarah, I will review your notification preferences and check whether emails are being delivered correctly.",
+    "createdAt": "2026-11-26T03:53:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-012",
+    "ticketId": "TKT-1004",
+    "senderId": "CUS-007",
+    "messageType": "customer",
+    "content": "It started after the latest application update. Other pages are loading correctly.",
+    "createdAt": "2026-11-26T04:02:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-052",
+    "ticketId": "TKT-1014",
+    "senderId": "CUS-002",
+    "messageType": "customer",
+    "content": "My notification settings are enabled, and I have already checked the spam folder.",
+    "createdAt": "2026-11-26T04:02:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-115",
+    "ticketId": "TKT-1029",
+    "senderId": "AGT-005",
+    "messageType": "agent",
+    "content": "Your subscription upgrade has been processed. The additional user allocation is now available.",
+    "createdAt": "2026-11-26T04:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-013",
+    "ticketId": "TKT-1004",
+    "senderId": "AGT-004",
+    "messageType": "internal_note",
+    "content": "Investigate dashboard request failures and check whether the issue is related to the latest release.",
+    "createdAt": "2026-11-26T04:12:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-053",
+    "ticketId": "TKT-1014",
+    "senderId": "AGT-002",
+    "messageType": "internal_note",
+    "content": "Review notification preferences and inspect the email delivery event history.",
+    "createdAt": "2026-11-26T04:12:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-082",
+    "ticketId": "TKT-1022",
+    "senderId": "CUS-014",
+    "messageType": "customer",
+    "content": "I am no longer receiving email notifications for important updates in my account.",
+    "createdAt": "2026-11-26T04:47:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-014",
+    "ticketId": "TKT-1004",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "The dashboard issue has been resolved. Please refresh the application and verify that your information is displayed correctly.",
+    "createdAt": "2026-11-26T04:47:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-054",
+    "ticketId": "TKT-1014",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Your notification delivery settings have been corrected. New email notifications should now arrive normally.",
+    "createdAt": "2026-11-26T04:47:58.434Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-083",
+    "ticketId": "TKT-1022",
+    "senderId": "AGT-004",
+    "messageType": "agent",
+    "content": "Hello Amelia, I will review your notification preferences and check whether emails are being delivered correctly.",
+    "createdAt": "2026-11-26T04:56:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-084",
+    "ticketId": "TKT-1022",
+    "senderId": "CUS-014",
+    "messageType": "customer",
+    "content": "My notification settings are enabled, and I have already checked the spam folder.",
+    "createdAt": "2026-11-26T05:07:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-085",
+    "ticketId": "TKT-1022",
+    "senderId": "AGT-004",
+    "messageType": "internal_note",
+    "content": "Review notification preferences and inspect the email delivery event history.",
+    "createdAt": "2026-11-26T05:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-055",
+    "ticketId": "TKT-1015",
+    "senderId": "CUS-009",
+    "messageType": "customer",
+    "content": "Whenever I upload a PDF document, the application displays an upload failed message.",
+    "createdAt": "2026-11-26T06:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-056",
+    "ticketId": "TKT-1015",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Hello James, I will investigate the file upload issue. Please confirm the document format and approximate file size.",
+    "createdAt": "2026-11-26T06:44:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-057",
+    "ticketId": "TKT-1015",
+    "senderId": "CUS-009",
+    "messageType": "customer",
+    "content": "The file is a PDF and is approximately 4 MB. Other PDF files are also failing.",
+    "createdAt": "2026-11-26T06:52:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-058",
+    "ticketId": "TKT-1015",
+    "senderId": "AGT-003",
+    "messageType": "internal_note",
+    "content": "Review file upload validation, storage availability and supported document formats.",
+    "createdAt": "2026-11-26T07:02:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-031",
+    "ticketId": "TKT-1009",
+    "senderId": "CUS-012",
+    "messageType": "customer",
+    "content": "I have been trying to log in since this morning, but the application keeps showing an invalid credentials error.",
+    "createdAt": "2026-11-26T07:10:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-071",
+    "ticketId": "TKT-1019",
+    "senderId": "CUS-008",
+    "messageType": "customer",
+    "content": "I am trying to download the invoice for my latest subscription payment, but the download button is not working.",
+    "createdAt": "2026-11-26T07:10:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-032",
+    "ticketId": "TKT-1009",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "Hello Charlotte, Thank you for contacting support. I will investigate your account access issue. Could you confirm whether you recently changed your password?",
+    "createdAt": "2026-11-26T07:26:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-072",
+    "ticketId": "TKT-1019",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Hello Sophia, I will check the invoice generation status and verify the available download options.",
+    "createdAt": "2026-11-26T07:26:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-033",
+    "ticketId": "TKT-1009",
+    "senderId": "CUS-012",
+    "messageType": "customer",
+    "content": "Yes, I changed my password yesterday. The new password is not working either.",
+    "createdAt": "2026-11-26T07:30:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-073",
+    "ticketId": "TKT-1019",
+    "senderId": "CUS-008",
+    "messageType": "customer",
+    "content": "The invoice appears in my billing history, but nothing happens when I click Download.",
+    "createdAt": "2026-11-26T07:30:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-059",
+    "ticketId": "TKT-1015",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "The document upload issue has been resolved. You can now retry uploading your PDF files.",
+    "createdAt": "2026-11-26T07:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-034",
+    "ticketId": "TKT-1009",
+    "senderId": "AGT-003",
+    "messageType": "internal_note",
+    "content": "Review account lockout events and verify the password reset history.",
+    "createdAt": "2026-11-26T07:40:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-074",
+    "ticketId": "TKT-1019",
+    "senderId": "AGT-001",
+    "messageType": "internal_note",
+    "content": "Verify the invoice file reference and document generation status.",
+    "createdAt": "2026-11-26T07:40:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-035",
+    "ticketId": "TKT-1009",
+    "senderId": "AGT-003",
+    "messageType": "agent",
+    "content": "We have restored your account access. Please use the password reset option and try signing in again.",
+    "createdAt": "2026-11-26T08:15:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-075",
+    "ticketId": "TKT-1019",
+    "senderId": "AGT-001",
+    "messageType": "agent",
+    "content": "Your invoice has been regenerated successfully. You can now download it from the billing history section.",
+    "createdAt": "2026-11-26T08:15:23.091Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-027",
+    "ticketId": "TKT-1008",
+    "senderId": "CUS-005",
+    "messageType": "customer",
+    "content": "One of our recently added team members cannot access the company workspace.",
+    "createdAt": "2026-11-26T08:17:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-028",
+    "ticketId": "TKT-1008",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Hello David, I will review the team invitation and workspace access settings for the affected member.",
+    "createdAt": "2026-11-26T08:32:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-029",
+    "ticketId": "TKT-1008",
+    "senderId": "CUS-005",
+    "messageType": "customer",
+    "content": "The team member accepted the invitation, but the workspace is not appearing.",
+    "createdAt": "2026-11-26T08:37:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-030",
+    "ticketId": "TKT-1008",
+    "senderId": "AGT-002",
+    "messageType": "agent",
+    "content": "Please confirm the invited team member's email address and whether they can access their account.",
+    "createdAt": "2026-11-26T08:57:03.282Z",
+    "attachments": []
+  },
+  {
+    "messageId": "MSG-001",
+    "ticketId": "TKT-1001",
+    "senderId": "CUS-001",
+    "messageType": "customer",
+    "content": "I have been trying to log in since this morning, but the application keeps showing an invalid credentials error.",
+    "createdAt": "2026-11-26T10:02:03.282Z",
+    "attachments": []
+  }
+]

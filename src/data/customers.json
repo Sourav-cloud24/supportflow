@@ -1,0 +1,137 @@
+[
+  {
+    "customerId": "CUS-001",
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "+27 00 000 1001",
+    "company": "ABC Technologies",
+    "avatar": null,
+    "customerSince": "2024-01-15"
+  },
+  {
+    "customerId": "CUS-002",
+    "name": "Sarah Wilson",
+    "email": "sarah.wilson@example.com",
+    "phone": "+27 00 000 1002",
+    "company": "CloudPoint Solutions",
+    "avatar": null,
+    "customerSince": "2024-03-20"
+  },
+  {
+    "customerId": "CUS-003",
+    "name": "Michael Brown",
+    "email": "michael.brown@example.com",
+    "phone": "+27 00 000 1003",
+    "company": "Northstar Consulting",
+    "avatar": null,
+    "customerSince": "2023-11-10"
+  },
+  {
+    "customerId": "CUS-004",
+    "name": "Emma Davis",
+    "email": "emma.davis@example.com",
+    "phone": "+27 00 000 1004",
+    "company": "BrightPath Digital",
+    "avatar": null,
+    "customerSince": "2025-02-12"
+  },
+  {
+    "customerId": "CUS-005",
+    "name": "David Johnson",
+    "email": "david.johnson@example.com",
+    "phone": "+27 00 000 1005",
+    "company": "Vertex Systems",
+    "avatar": null,
+    "customerSince": "2024-07-08"
+  },
+  {
+    "customerId": "CUS-006",
+    "name": "Olivia Taylor",
+    "email": "olivia.taylor@example.com",
+    "phone": "+27 00 000 1006",
+    "company": "BlueWave Media",
+    "avatar": null,
+    "customerSince": "2025-04-16"
+  },
+  {
+    "customerId": "CUS-007",
+    "name": "Daniel Anderson",
+    "email": "daniel.anderson@example.com",
+    "phone": "+27 00 000 1007",
+    "company": "Summit Financial",
+    "avatar": null,
+    "customerSince": "2023-09-25"
+  },
+  {
+    "customerId": "CUS-008",
+    "name": "Sophia Martinez",
+    "email": "sophia.martinez@example.com",
+    "phone": "+27 00 000 1008",
+    "company": "Nova Creative",
+    "avatar": null,
+    "customerSince": "2024-05-03"
+  },
+  {
+    "customerId": "CUS-009",
+    "name": "James Thomas",
+    "email": "james.thomas@example.com",
+    "phone": "+27 00 000 1009",
+    "company": "CoreLink Services",
+    "avatar": null,
+    "customerSince": "2025-01-07"
+  },
+  {
+    "customerId": "CUS-010",
+    "name": "Isabella Moore",
+    "email": "isabella.moore@example.com",
+    "phone": "+27 00 000 1010",
+    "company": "Greenfield Solutions",
+    "avatar": null,
+    "customerSince": "2024-08-19"
+  },
+  {
+    "customerId": "CUS-011",
+    "name": "Ethan Jackson",
+    "email": "ethan.jackson@example.com",
+    "phone": "+27 00 000 1011",
+    "company": "PixelWorks Studio",
+    "avatar": null,
+    "customerSince": "2025-06-11"
+  },
+  {
+    "customerId": "CUS-012",
+    "name": "Charlotte White",
+    "email": "charlotte.white@example.com",
+    "phone": "+27 00 000 1012",
+    "company": "Oakwood Enterprises",
+    "avatar": null,
+    "customerSince": "2024-02-14"
+  },
+  {
+    "customerId": "CUS-013",
+    "name": "Benjamin Harris",
+    "email": "benjamin.harris@example.com",
+    "phone": "+27 00 000 1013",
+    "company": "PrimeTech Group",
+    "avatar": null,
+    "customerSince": "2023-12-05"
+  },
+  {
+    "customerId": "CUS-014",
+    "name": "Amelia Clark",
+    "email": "amelia.clark@example.com",
+    "phone": "+27 00 000 1014",
+    "company": "Elevate Business",
+    "avatar": null,
+    "customerSince": "2025-03-21"
+  },
+  {
+    "customerId": "CUS-015",
+    "name": "Lucas Lewis",
+    "email": "lucas.lewis@example.com",
+    "phone": "+27 00 000 1015",
+    "company": "Silverline Networks",
+    "avatar": null,
+    "customerSince": "2024-10-09"
+  }
+]

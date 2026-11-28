@@ -1,0 +1,50 @@
+[
+  {
+    "agentId": "AGT-001",
+    "name": "Alex Morgan",
+    "email": "alex.morgan@supportflow.example",
+    "avatar": null,
+    "role": "support_agent",
+    "availability": "online"
+  },
+  {
+    "agentId": "AGT-002",
+    "name": "Emily Davis",
+    "email": "emily.davis@supportflow.example",
+    "avatar": null,
+    "role": "senior_agent",
+    "availability": "busy"
+  },
+  {
+    "agentId": "AGT-003",
+    "name": "James Lee",
+    "email": "james.lee@supportflow.example",
+    "avatar": null,
+    "role": "support_agent",
+    "availability": "away"
+  },
+  {
+    "agentId": "AGT-004",
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@supportflow.example",
+    "avatar": null,
+    "role": "team_lead",
+    "availability": "online"
+  },
+  {
+    "agentId": "AGT-005",
+    "name": "Ryan Parker",
+    "email": "ryan.parker@supportflow.example",
+    "avatar": null,
+    "role": "support_agent",
+    "availability": "offline"
+  },
+  {
+    "agentId": "AGT-006",
+    "name": "Natalie Scott",
+    "email": "natalie.scott@supportflow.example",
+    "avatar": null,
+    "role": "senior_agent",
+    "availability": "online"
+  }
+]
